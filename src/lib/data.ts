@@ -33,7 +33,7 @@ export const courseCategories: CourseCategory[] = [
 export const courses: Course[] = [
     {
         id: "1",
-        title: "INEMA Inteligência Artificial INEMA.CLUB",
+        title: "ARCKHÉ Inteligência Artificial ARCKHÉ AI",
         description: "Explore o mundo da Inteligência Artificial e aprenda a criar soluções inovadoras com as mais recentes tecnologias do mercado.",
         category: "ai",
         tags: ["TURMA ABERTA", "IA"],
@@ -78,7 +78,7 @@ export const courses: Course[] = [
 export const calendar: CalendarEntry[] = [
     {
         id: "1",
-        course: "INEMA Inteligência Artificial INEMA.CLUB",
+        course: "ARCKHÉ Inteligência Artificial ARCKHÉ AI",
         duration: "40 horas",
         dates: "03/02/2026 a 14/02/2026",
         period: "Noite",
