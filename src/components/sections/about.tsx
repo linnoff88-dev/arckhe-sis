@@ -17,7 +17,7 @@ export default function AboutSection() {
                             Mais de 30 anos formando profissionais de tecnologia.
                         </h2>
                         <p className="text-lg text-muted-foreground">
-                            A SISNEMA atua desde 1990 capacitando profissionais e empresas em tecnologia da informação, com foco em conhecimento prático, certificações oficiais e soluções corporativas sob medida.
+                            A SISNEMA atua desde 1990 capacitando profissionais e empresas em tecnologia da informaçêo, com foco em conhecimento prático, certificações oficiais e soluções corporativas sob medida.
                         </p>
                     </div>
                     <div className="grid grid-cols-2 gap-4 lg:col-span-1">

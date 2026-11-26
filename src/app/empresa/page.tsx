@@ -16,14 +16,14 @@ export default function CompanyPage() {
                 <div className="container mx-auto px-4 max-w-4xl">
                     <header className="text-center mb-12">
                         <h1 className="text-4xl font-bold tracking-tight">Sisnema: o saber que liberta</h1>
-                        <p className="text-muted-foreground mt-2">Fundada em 1990, nossa história é marcada por inovação e pioneirismo.</p>
+                        <p className="text-muted-foreground mt-2">Fundada em 1990, nossa história é marcada por inovaçêo e pioneirismo.</p>
                     </header>
                     <div className="prose prose-invert prose-lg mx-auto mb-12">
                         <p>
-                            Fundada em 1990, a Sisnema nasceu em um contexto de grandes transformações tecnológicas. Desde o início, nosso foco esteve em redes e conectividade, sendo pioneiros na implementação de soluções Novell na região. Ao longo de mais de três décadas, evoluímos com o mercado, sempre na vanguarda da educação em TI.
+                            Fundada em 1990, a Sisnema nasceu em um contexto de grandes transformações tecnológicas. Desde o início, nosso foco esteve em redes e conectividade, sendo pioneiros na implementaçêo de soluções Novell na regiêo. Ao longo de mais de três décadas, evoluímos com o mercado, sempre na vanguarda da educaçêo em TI.
                         </p>
                         <p>
-                            Nossa missão é capacitar profissionais e empresas a atingirem seu pleno potencial através do conhecimento. Acreditamos que a tecnologia é uma ferramenta de libertação e progresso, e nosso compromisso é fornecer o caminho para que nossos alunos e parceiros dominem essa ferramenta.
+                            Nossa missêo é capacitar profissionais e empresas a atingirem seu pleno potencial através do conhecimento. Acreditamos que a tecnologia é uma ferramenta de libertaçêo e progresso, e nosso compromisso é fornecer o caminho para que nossos alunos e parceiros dominem essa ferramenta.
                         </p>
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">

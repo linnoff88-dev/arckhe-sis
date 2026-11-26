@@ -9,7 +9,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-body" });
 
 export const metadata: Metadata = {
   title: "Sisnema Academy",
-  description: "Educação e Tecnologia para Profissionais que Constroem o Futuro.",
+  description: "Educaçêo e Tecnologia para Profissionais que Constroem o Futuro.",
 };
 
 export default function RootLayout({

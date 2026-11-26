@@ -40,7 +40,7 @@ export default function CalendarPage() {
                                         <SelectContent>
                                             <SelectItem value="noite">Noite</SelectItem>
                                             <SelectItem value="sabados">Sábados/Tarde</SelectItem>
-                                            <SelectItem value="manha">Manhã</SelectItem>
+                                            <SelectItem value="manha">Manhê</SelectItem>
                                             <SelectItem value="tarde">Tarde</SelectItem>
                                         </SelectContent>
                                     </Select>
@@ -69,7 +69,7 @@ export default function CalendarPage() {
                             <TableHeader>
                                 <TableRow>
                                     <TableHead>Curso</TableHead>
-                                    <TableHead className="hidden md:table-cell">Duração</TableHead>
+                                    <TableHead className="hidden md:table-cell">Duraçêo</TableHead>
                                     <TableHead>Datas</TableHead>
                                     <TableHead className="hidden md:table-cell">Período</TableHead>
                                     <TableHead className="text-right"></TableHead>

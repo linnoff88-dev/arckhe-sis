@@ -4,8 +4,8 @@ import { BookOpen, Briefcase, ShieldCheck } from "lucide-react";
 const solutions = [
     {
         icon: <BookOpen className="w-8 h-8 text-primary" />,
-        title: "Educação Profissional",
-        description: "Treinamentos presenciais e online, cursos oficiais, formações completas e capacitação contínua em TI."
+        title: "Educaçêo Profissional",
+        description: "Treinamentos presenciais e online, cursos oficiais, formações completas e capacitaçêo contínua em TI."
     },
     {
         icon: <Briefcase className="w-8 h-8 text-primary" />,
@@ -24,7 +24,7 @@ export default function SolutionsSection() {
         <section className="py-20 md:py-32 px-4 bg-card">
             <div className="container mx-auto text-center">
                 <h2 className="font-headline text-3xl md:text-4xl font-semibold tracking-tight text-foreground mb-12">
-                    Soluções em Educação e Tecnologia.
+                    Soluções em Educaçêo e Tecnologia.
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                     {solutions.map((solution, index) => (

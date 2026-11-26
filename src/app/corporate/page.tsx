@@ -11,7 +11,7 @@ const services = [
     { icon: <Handshake />, name: "Consultoria" },
     { icon: <Wrench />, name: "Implementações e Projetos" },
     { icon: <BarChart />, name: "Teste de Vulnerabilidade" },
-    { icon: <FileText />, name: "Documentação" },
+    { icon: <FileText />, name: "Documentaçêo" },
     { icon: <Layers />, name: "Suporte e Monitoramento" },
 ];
 

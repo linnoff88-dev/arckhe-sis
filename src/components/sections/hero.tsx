@@ -10,10 +10,10 @@ export default function HeroSection() {
       </div>
       <div className="relative z-10 max-w-4xl mx-auto flex flex-col items-center">
         <h1 className="font-headline text-4xl md:text-6xl font-semibold tracking-tighter text-foreground mb-6 animate-scroll-reveal" style={{ animationDelay: '0.2s' }}>
-          Educação e Tecnologia para Profissionais que Constroem o Futuro.
+          Educaçêo e Tecnologia para Profissionais que Constroem o Futuro.
         </h1>
         <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mb-10 animate-scroll-reveal" style={{ animationDelay: '0.4s' }}>
-          Capacitação técnica, treinamentos oficiais e soluções corporativas em TI desde 1990.
+          Capacitaçêo técnica, treinamentos oficiais e soluções corporativas em TI desde 1990.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 animate-scroll-reveal" style={{ animationDelay: '0.6s' }}>
           <Button asChild size="lg" className="bg-gradient-to-r from-primary to-accent text-primary-foreground font-semibold shadow-lg hover:shadow-primary/40 transition-shadow">
