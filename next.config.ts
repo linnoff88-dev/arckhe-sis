@@ -5,7 +5,7 @@ const isProd = process.env.NODE_ENV === "production";
 const nextConfig: NextConfig = {
   output: "export",
   basePath: isProd ? "/sis" : "",
-  assetPrefix: isProd ? "/sis/" : "",
+  assetPrefix: isProd ? "/arckhe-sis/" : "",
   images: {
     unoptimized: true,
     remotePatterns: [
