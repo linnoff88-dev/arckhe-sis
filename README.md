@@ -1,10 +1,10 @@
-[![arckhe-sis — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-sis/)
+[![arckhe-sis — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-sis/guia/)
 
 # arckhe-sis — ARCKHÉ AI
 
 Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
-**URL:** https://linnoff88-dev.github.io/arckhe-sis/
+**URL:** https://linnoff88-dev.github.io/arckhe-sis/guia/
 
 ## Estrutura
 
@@ -14,7 +14,7 @@ Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
 ## Navegação
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-sis/)
+- [Página publicada](https://linnoff88-dev.github.io/arckhe-sis/guia/)
 - [Repositório](https://github.com/linnoff88-dev/arckhe-sis)
 
 ---
