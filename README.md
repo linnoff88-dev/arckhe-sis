@@ -1,22 +1,32 @@
-[![arckhe-sis — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-sis/guia/)
-
 # arckhe-sis — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-sis](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-sis/guia/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-sis/guia/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-sis/guia/](https://linnoff88-dev.github.io/arckhe-sis/guia/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `src/` | Conteúdo publicado |
+- `CLAUDE.md`
+- `components.json`
+- `guia`
+- `next-env.d.ts`
+- `next.config.ts`
+- `node_modules`
+- `out`
+- `package-lock.json`
+- `package.json`
+- `postcss.config.mjs`
+- `src`
+- `tailwind.config.ts`
 
-## Navegação
+## Na mesma família (N13)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-sis/guia/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-sis)
+Outros projetos do núcleo **N13** — Educação ARCKHÉ (cursos temáticos avulsos):
+
+- [curso-monetizacao](https://linnoff88-dev.github.io/arckhe-curso-monetizacao/guia/)
+- [do-prompt-ao-papel](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel/guia/)
+- [curso-cinema-ia](https://linnoff88-dev.github.io/arckhe-curso-cinema-ia/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-sis](https://github.com/linnoff88-dev/arckhe-sis)
+ARCKHÉ AI · [arckhe-sis](https://github.com/linnoff88-dev/arckhe-sis)
